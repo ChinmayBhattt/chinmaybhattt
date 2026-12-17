@@ -2,7 +2,7 @@
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=chinmaybhattt&label=Profile%20views&color=0e75b6&style=flat" alt="chinmaybhattt" /> </p>
 
 <p align="center"> 
-  <img src="Images/2.png" width="100%" />
+  <img src="Images/HUPIC2.png" width="100%" />
 </p>
  
 <!-- <p align="center"> <img src="https://komarev.com/ghpvc/?username=chinmaybhattt&label=Profile%20views&color=0e75b6&style=flat" alt="chinmaybhattt" /> </p> -->
