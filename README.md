@@ -61,7 +61,7 @@
 
 ## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" /> About Me 
 <!--https://cdn.dribbble.com/userupload/19716588/file/original-e0d213e8642d6075915e55bb8adbd422.gif --->
-- **Co-Founder** @Hacker's Unity <img src="https://github.com/ChinmayBhattt/chinmaybhattt/blob/main/Images/cubeAnimation.gif" min-width="350px" max-width="350px" width="450" align="right">
+- **Operations** @Hacker's Unity <img src="https://github.com/ChinmayBhattt/chinmaybhattt/blob/main/Images/cubeAnimation.gif" min-width="350px" max-width="350px" width="450" align="right">
 - **10x Global & National Hackathon Organizer**
 - **𝟱 𝗠𝗶𝗹𝗶𝗶𝗼𝗻 Platform Impressions • Hacker's Unity**
 - **𝗢𝗿𝗴𝗮𝗻𝗶𝘀𝗲𝗿:** - (HackStorm 1.0, WCHL 2025, HackVision, CodeWars)
