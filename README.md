@@ -66,7 +66,7 @@
 - Hosted 𝟭𝟱+ 𝗧𝗲𝗰𝗵 𝗘𝘃𝗲𝗻𝘁𝘀 across Jaipur, Mumbai and Delhi.
 - Contributed to 𝟱 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺 𝗜𝗺𝗽𝗿𝗲𝘀𝘀𝗶𝗼𝗻𝘀 through 𝗛𝗮𝗰𝗸𝗲𝗿'𝘀 𝗨𝗻𝗶𝘁𝘆 events and campus outreach.
 - Helped build a 𝟱𝟬,𝟬𝟬𝟬+ 𝗦𝘁𝗿𝗼𝗻𝗴 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗡𝗲𝘁𝘄𝗼𝗿𝗸.
-- Established 𝟯 𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝗖𝗮𝗺𝗽𝘂𝘀 𝗖𝗵𝗮𝗽𝘁𝗲𝗿𝘀 at PCU, Subodh College and Arya College of Engineering.
+- Established 𝟯 𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝗖𝗮𝗺𝗽𝘂𝘀 𝗖𝗵𝗮𝗽𝘁𝗲𝗿𝘀 at PCU, Subodh College and ACE Jaipur.
 - Supported the launch of 𝟳 𝗦𝘁𝗮𝗿𝘁𝘂𝗽𝘀 through a network of developers and mentors.
 - Worked as a 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗠𝗲𝗻𝘁𝗼𝗿 𝗮𝘁 𝗡𝗲𝘅𝗕𝗼𝗿𝗮 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝗶𝗲𝘀, guiding students in AI, Web Development, API Integration and Database Management.
 - Worked as a 𝗪𝗲𝗯 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗦𝗘𝗢 𝗜𝗻𝘁𝗲𝗿𝗻 𝗮𝘁 𝗧𝗿𝗮𝗶𝗻𝘇𝗲𝘅 𝗔𝗜, developing client websites and integrating payment systems.
