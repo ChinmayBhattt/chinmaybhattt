@@ -99,10 +99,8 @@ Feel free to connect or collaborate! chinmaybhatt26@gmail.com ![](chinmaybhatt26
 
 ## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif"   width="45" height="45" align="center" >  Languages And Tools:
   
-## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="45" height="45" align="center"> Languages And Tools:
-
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=ts,py,js,cpp,html,css,nextjs,react,tailwind,nodejs,fastapi,vite,threejs,electron,cloudflare,supabase,firebase,postgres,redis,vercel,appwrite,git,github,githubactions,docker,nginx,kafka,postman,pnpm,blender,figma&perline=11" alt="Languages, Frameworks, Cloud & Tools" />
+  <img src="https://skillicons.dev/icons?i=py,js,cpp,nextjs,react,nodejs,fastapi,electron,cloudflare,supabase,firebase,postgres,redis,vercel,appwrite,git,github,githubactions,docker,nginx,kafka,postman,pnpm,blender,figma&perline=16" alt="Languages, Frameworks, Cloud & Tools" />
 </p>
 
 ### 🤖 AI, Agentic Stack & Services:
