@@ -83,8 +83,13 @@ Feel free to connect or collaborate! chinmaybhatt26@gmail.com ![](chinmaybhatt26
 <p align="left">
 
 <a href = "https://instagram.com/chinmaybhattt"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<a href = "https://x.com/chinmaybhattt"><img src="https://img.icons8.com/fluent/48/000000/twitter"/></a>
-<a href = "https://discord.com/invite/xcNNqdDhce"><img src="https://img.icons8.com/color/48/000000/discord"/></a>
+<a href="https://x.com/chinmaybhattt">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://img.icons8.com/ios-filled/48/FFFFFF/twitterx.png" />
+    <source media="(prefers-color-scheme: light)" srcset="https://img.icons8.com/ios-filled/48/000000/twitterx.png" />
+    <img src="https://img.icons8.com/ios-filled/48/000000/twitterx.png" alt="X" width="48" height="48" />
+  </picture>
+</a><a href = "https://discord.com/invite/xcNNqdDhce"><img src="https://img.icons8.com/color/48/000000/discord"/></a>
 <a href = "https://linkedin.com/in/chinmaybhattt"><img src="https://img.icons8.com/color/48/000000/linkedin"/></a>
 <a href = "https://linktr.ee/ChinmayBhattt"><img src="https://img.icons8.com/color/48/000000/linktree"/></a>
 <a href = "https://www.youtube.com/@HackerUnity"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a>
@@ -94,11 +99,32 @@ Feel free to connect or collaborate! chinmaybhatt26@gmail.com ![](chinmaybhatt26
 
 ## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif"   width="45" height="45" align="center" >  Languages And Tools:
   
-  <a href="[![My Skills](https://skillicons.dev/icons?i=js,html,css,wasm)](https://skillicons.dev)">
-      <img src="https://skillicons.dev/icons?i=cpp,python,cs,javascript,mongodb,nodejs,react,sklearn,postgresql,git,typescript,fastapi,tailwindcss,wordpress,arduino" />
-    <!--<img src="https://github.com/ChinmayBhattt/chinmaybhattt/blob/main/Images/OpenRocket_logo.png" height="48" width="48"/> -->
-    
-  </a>
+## <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="45" height="45" align="center"> Languages And Tools:
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,py,js,cpp,html,css,nextjs,react,tailwind,nodejs,fastapi,vite,threejs,electron,cloudflare,supabase,firebase,postgres,redis,vercel,appwrite,git,github,githubactions,docker,nginx,kafka,postman,pnpm,blender,figma&perline=11" alt="Languages, Frameworks, Cloud & Tools" />
+</p>
+
+### 🤖 AI, Agentic Stack & Services:
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Cloudflare%20Workers%20AI-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare Workers AI" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Pydantic%20AI-E92063?style=for-the-badge&logo=pydantic&logoColor=white" alt="Pydantic AI" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Upstash%20Redis-00E9A3?style=for-the-badge&logo=upstash&logoColor=black" alt="Upstash Redis" />
+  <img src="https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white" alt="Resend" />
+  <img src="https://img.shields.io/badge/Razorpay-0C2451?style=for-the-badge&logo=razorpay&logoColor=3395FF" alt="Razorpay" />
+  <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary" />
+  <img src="https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+</p>
 
 <!--- <hr> --->
 <img src="https://www.animatedimages.org/data/media/562/animated-line-image-0184.gif" width="1920" />
