@@ -62,20 +62,18 @@
 ## <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif?raw=true" width="30" /> About Me 
 <!--https://cdn.dribbble.com/userupload/19716588/file/original-e0d213e8642d6075915e55bb8adbd422.gif --->
 - **Operations** @Hacker's Unity <img src="https://github.com/ChinmayBhattt/chinmaybhattt/blob/main/Images/cubeAnimation.gif" min-width="350px" max-width="350px" width="450" align="right">
-- **10x Global & National Hackathon Organizer**
-- **𝟱 𝗠𝗶𝗹𝗶𝗶𝗼𝗻 Platform Impressions • Hacker's Unity**
-- **𝗢𝗿𝗴𝗮𝗻𝗶𝘀𝗲𝗿:** - (HackStorm 1.0, WCHL 2025, HackVision, CodeWars)
-- **LinkedIn**: **150k+** Impressions | **50k+** Engagements
-- **Achievement**: 10,000+ Community Netowrk Global • 𝗥𝗮𝗻𝗸 #𝟳 𝗼𝗻 𝗚𝗶𝘁𝗛𝘂𝗯.
-- **5𝟬,𝟬𝟬𝟬+ Strong Community Network across the 𝗨𝗞 𝗮𝗻𝗱 𝗜𝗻𝗱𝗶𝗮.**
-- **𝗧𝗿𝗮𝗶𝗻𝗲𝗱 60,000+ Students in AI, Web and App Development.**
-- **Skilled in**:  
-  - Programming: `C++`, `Python`  
-  - Agentic AI: `LangChain`, `Pydantic AI`, `LangSmith`, `LangGraph`, `Claude`  
-- **Tools**:  
-  - `n8n`,`Zapier`,`GumLoop AI`,`Figma/Canva`, `WordPress`, `Git/GitHub`, `Jupyter`, , `MATLAB`, `OpenRocket`
-- **Exploring**: Rocket Science alongside Programming and Design  
-- **Growth**: Exploring Connections in UK and United States
+- Organized 𝟭𝟬+ 𝗡𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗮𝗻𝗱 𝗜𝗻𝘁𝗲𝗿𝗻𝗮𝘁𝗶𝗼𝗻𝗮𝗹 𝗛𝗮𝗰𝗸𝗮𝘁𝗵𝗼𝗻𝘀, including HackStorm, WCHL 2025, ChatGPT Codex Hackathon, SPHINX at MNIT, CodeWars and Code Yudh Chandigarh.
+- Hosted 𝟭𝟱+ 𝗧𝗲𝗰𝗵 𝗘𝘃𝗲𝗻𝘁𝘀 across Jaipur, Mumbai and Delhi.
+- Contributed to 𝟱 𝗠𝗶𝗹𝗹𝗶𝗼𝗻 𝗣𝗹𝗮𝘁𝗳𝗼𝗿𝗺 𝗜𝗺𝗽𝗿𝗲𝘀𝘀𝗶𝗼𝗻𝘀 through 𝗛𝗮𝗰𝗸𝗲𝗿'𝘀 𝗨𝗻𝗶𝘁𝘆 events and campus outreach.
+- Helped build a 𝟱𝟬,𝟬𝟬𝟬+ 𝗦𝘁𝗿𝗼𝗻𝗴 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗲𝗿 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 𝗡𝗲𝘁𝘄𝗼𝗿𝗸.
+- Established 𝟯 𝗢𝗳𝗳𝗶𝗰𝗶𝗮𝗹 𝗖𝗮𝗺𝗽𝘂𝘀 𝗖𝗵𝗮𝗽𝘁𝗲𝗿𝘀 at PCU, Subodh College and Arya College of Engineering.
+- Supported the launch of 𝟳 𝗦𝘁𝗮𝗿𝘁𝘂𝗽𝘀 through a network of developers and mentors.
+- Worked as a 𝗧𝗲𝗰𝗵𝗻𝗶𝗰𝗮𝗹 𝗠𝗲𝗻𝘁𝗼𝗿 𝗮𝘁 𝗡𝗲𝘅𝗕𝗼𝗿𝗮 𝗧𝗲𝗰𝗵𝗻𝗼𝗹𝗼𝗴𝗶𝗲𝘀, guiding students in AI, Web Development, API Integration and Database Management.
+- Worked as a 𝗪𝗲𝗯 𝗗𝗲𝘃𝗲𝗹𝗼𝗽𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗦𝗘𝗢 𝗜𝗻𝘁𝗲𝗿𝗻 𝗮𝘁 𝗧𝗿𝗮𝗶𝗻𝘇𝗲𝘅 𝗔𝗜, developing client websites and integrating payment systems.
+- Building 𝗛𝗮𝗿𝗽𝘆 𝗔𝗜 - 𝗛𝗮𝗿𝗻𝗲𝘀𝘀 𝗔𝗴𝗲𝗻𝘁, an AI-powered platform featuring version control, browser automation and workspace management.
+- Developed a 𝗚𝗶𝘁𝗛𝘂𝗯 𝗜𝘀𝘀𝘂𝗲 𝗥𝗲𝘀𝗼𝗹𝘂𝘁𝗶𝗼𝗻 𝗔𝗴𝗲𝗻𝘁 using Python, LangGraph and Google Gemini.
+- Skilled in 𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗔𝗜, 𝗣𝘆𝘁𝗵𝗼𝗻, 𝗟𝗮𝗻𝗴𝗖𝗵𝗮𝗶𝗻 𝗮𝗻𝗱 𝗠𝗖𝗣 𝗜𝗻𝘁𝗲𝗴𝗿𝗮𝘁𝗶𝗼𝗻.
+- Experienced with 𝗖𝗹𝗼𝘂𝗱𝗳𝗹𝗮𝗿𝗲, 𝗦𝘂𝗽𝗮𝗯𝗮𝘀𝗲, 𝗥𝗲𝗱𝗶𝘀, 𝗣𝗼𝘀𝘁𝗴𝗿𝗲𝗦𝗤𝗟, 𝗖𝗹𝗼𝘂𝗱𝗶𝗻𝗮𝗿𝘆, 𝗩𝗲𝗿𝗰𝗲𝗹 𝗮𝗻𝗱 𝗚𝗶𝘁𝗛𝘂𝗯 𝗔𝗰𝘁𝗶𝗼𝗻𝘀.
 
 Feel free to connect or collaborate! chinmaybhatt26@gmail.com ![](chinmaybhatt26@gmail.com)  
 
